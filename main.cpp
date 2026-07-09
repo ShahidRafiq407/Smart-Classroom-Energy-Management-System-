@@ -1,7 +1,7 @@
 // --- BLYNK CREDENTIALS ---
-#define BLYNK_TEMPLATE_ID "TMPL6ltNA2Pl6"
-#define BLYNK_TEMPLATE_NAME "Smart Classroom"
-#define BLYNK_AUTH_TOKEN "5giXZa84Xi1ZqCxh0qA1gSGOOytbaN9z"
+#define BLYNK_TEMPLATE_ID "your template id"
+#define BLYNK_TEMPLATE_NAME "your template name"
+#define BLYNK_AUTH_TOKEN "your blynk token"
 
 #include <WiFi.h>
 #include <WiFiClient.h>
