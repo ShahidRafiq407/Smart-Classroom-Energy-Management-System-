@@ -161,7 +161,7 @@ If you want to monitor the classroom from your phone, set up your Blynk project 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/SMBRobotics/smart-classroom-energy-management.git
+   git clone https://github.com/shahidrafiq407/smart-classroom-energy-management.git
    cd smart-classroom-energy-management
    ```
 
