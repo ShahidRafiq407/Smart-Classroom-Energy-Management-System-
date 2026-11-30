@@ -234,3 +234,5 @@ Passionate about building smart embedded systems, IoT, and robotics solutions.
 If this project helped you, consider giving it a ⭐
 
 </div>
+
+[Project overview, pin assignments and setup notes](docs/project-overview.md)
