@@ -21,6 +21,15 @@ flowchart TD
 - Python and YOLOv8 handle the occupancy detection. The vision process sends zone decisions over USB serial.
 - The ESP32 firmware applies the zone decisions at its relay outputs.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| Host computer and camera | Run the occupancy detector | Python, OpenCV, and YOLOv8 |
+| NodeMCU-32S | Receives the zone decisions | USB serial link to host |
+| Relay board | Provides lighting and fan command outputs | Four zone commands and one exhaust command |
+| MQ135 analog sensor | Provides the air-quality input | Conditioned analog reading |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -45,3 +54,22 @@ flowchart TD
 ## Source files
 
 - [source/AI_Vision_Python/brain_python.py](../source/AI_Vision_Python/brain_python.py)
+- [source/firmware/bench/platformio.ini](../source/firmware/bench/platformio.ini)
+- [source/firmware/bench/src/main.cpp](../source/firmware/bench/src/main.cpp)
+- [source/vision/brain_python.py](../source/vision/brain_python.py)
+- [source/vision/requirements.txt](../source/vision/requirements.txt)
+
+## Release notes
+
+- The released ESP32 bench firmware traces the zone outputs over serial with the appliance relays disconnected. Blynk settings are placeholders and network startup is disabled by default. The vision script expects the YOLOv8n model weights from Ultralytics.
+
+## Project images
+
+![ESP32 and relay hardware from the classroom controller.](../assets/images/classroom-relay-controller.webp)
+*ESP32 and relay hardware from the classroom controller.*
+
+![Interior of the classroom demonstrator used to show zone switching.](../assets/images/classroom-demonstrator.webp)
+*Interior of the classroom demonstrator used to show zone switching.*
+
+![Interior view of the classroom demonstrator and its actuator layout.](../assets/classroom-model.webp)
+*Interior view of the classroom demonstrator and its actuator layout.*
