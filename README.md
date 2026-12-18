@@ -2,7 +2,7 @@
 
 An intelligent, AI-powered system designed to automate classroom appliances and save energy. Instead of manually turning fans and lights on or off, this system uses a camera and a YOLOv8 AI model to figure out exactly where people are sitting. It then talks to an ESP32 microcontroller over USB serial to switch on the lights and only the specific fans needed (Left, Right, or Teacher's zone). 
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Smart Classroom Energy Management System 🏫 guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/vision-based-classroom-energy-management/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Smart Classroom Energy Management System 🏫 guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/smart-classroom-energy/).
 
 Plus, it keeps an eye on the air quality! An MQ135 sensor monitors the room's air pollution level. If it gets too stuffy, the ESP32 autonomously turns on the exhaust fan and pushes an update straight to your phone via the Blynk IoT app.
 
